@@ -1,0 +1,6 @@
+{
+  "name": "Dental Care",
+  "description": "A cinematic modern dental clinic experience showcasing advanced treatments, digital dental technology, specialist doctors, and effortless appointment requests.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
